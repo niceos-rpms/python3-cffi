@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/cffi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-cffi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cffi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.17.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e173042d8f533ee6d7e3c56d7a08c93b3d238afb209a1e1b61b6df4ebaac6d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "12892923281f5e125bc98edab5407ed2f8116ffe36e7eb2f96a2eae9f4a69a78"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cffi@1.17.1-1",
+      "type": "library",
+      "version": "1.17.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1c39c6016c32bc48dd54561950ebd6836e1670f2ae46128f67cf49e789c52824"
+        }
+      ],
+      "name": "cffi-1.17.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pypi.python.org/packages/source/c/cffi/cffi-1.17.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cffi-1.17.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "cffi",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-cffi"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cffi"
+        }
+      ],
+      "purl": "pkg:pypi/cffi@1.17.1",
+      "type": "library",
+      "version": "1.17.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/cffi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-cffi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cffi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.17.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e173042d8f533ee6d7e3c56d7a08c93b3d238afb209a1e1b61b6df4ebaac6d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "12892923281f5e125bc98edab5407ed2f8116ffe36e7eb2f96a2eae9f4a69a78"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cffi@1.17.1-1",
+      "type": "library",
+      "version": "1.17.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

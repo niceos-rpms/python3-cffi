@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "cffi-1.17.1.tar.gz",
+      "gost12": "64a1c81afd6bf7d619f8dd32e4bdc7baa353c23adfe7e2c50383529a76532e50",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cffi-1.17.1.tar.gz",
+      "remote_url": "https://pypi.python.org/packages/source/c/cffi/cffi-1.17.1.tar.gz",
+      "sha256": "1c39c6016c32bc48dd54561950ebd6836e1670f2ae46128f67cf49e789c52824",
+      "size": 516621,
+      "token": "https://pypi.python.org/packages/source/c/cffi/cffi-1.17.1.tar.gz",
+      "wanted": "cffi-1.17.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-cffi",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.17.1-1",
+    "name": "python3-cffi",
+    "release": "1",
+    "version": "1.17.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-cffi.spec",
+    "gost12": "eb9dd7b8317458069462c88b4d3b28f52f0ece9b463c8eb08bea4289e01048b9",
+    "preprocessed_sha256": "dbbffed05b77d3d03602d1611a2589b61af244221b336c9cc9a4fed32fb99ac3",
+    "sha256": "9e173042d8f533ee6d7e3c56d7a08c93b3d238afb209a1e1b61b6df4ebaac6d3"
+  }
+}
